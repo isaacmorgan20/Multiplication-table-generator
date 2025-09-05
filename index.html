@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <div class="border-1 border-gray-200 shadow-lg lg:w-200 md:mx-5 md:mt-50 lg:mt-9 mt-10 mx-2 lg:ml-70 p-9 shadow-red-500 bg-yellow-300 rounded-lg" id="div">
+     <h1 class="lg:text-3xl text-xl font-bold pb-6 text-center">Multiplication Table Generator</h1>
+     <div class="lg:flex md:flex">
+        <div class="rounded-lg p-3 bg-green-300">
+    <h2 class="text-center lg:text-2xl text-xl">Enter your number </h2>
+    <br>
+    <input type="number" name="" id="write" class=" border-1 rounded-lg shadow-md p-3 border-b-3 focus:border-red-400 focus:outline-0 w-full lg:mt-8 bg-white">
+    <button onclick="answer()" class="bg-blue-400 rounded-lg w-full p-2 lg:mt-30 mt-7 hover:bg-blue-700 hover:text-white">Get report</button>
+    <button onclick="reset()" class="bg-blue-400 rounded-lg w-full p-2 lg:mt-7 mt-4 hover:bg-blue-700 hover:text-white">Reset</button>
+    </div>
+    <div class="rounded-lg p-9 lg:w-90 md:w-70 lg:ml-7 md:ml-7 md:mt-0 mt-8 bg-white">
+        <p id="go" class="text-center text-2xl font-bold underline"></p>
+        <p id="see"></p>
+    </div>
+    </div>
+    </div>
+
+    <script>
+        let t = document.getElementById("write")
+        let v = document.getElementById("see")
+        let y = document.getElementById("go")
+
+        function answer(){
+            for(let g = 1; g <= 12; g++){
+                v.innerHTML+=(` ${t.value} x ${g} = ${t.value * g} <br>`) 
+                y.innerHTML=(`${t.value}x table `)
+            }
+        }
+
+        function reset(){
+            y.innerHTML= " "
+            v.innerHTML=" "
+            
+        }
+    </script>
+    
+</body>
+</html>
