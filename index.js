@@ -7,22 +7,16 @@
         let bac = document.getElementById("bac")
         let previous = document.getElementById("previous")
 
-        
-
         function answer(){    
             for(let g = 1; g <= 12; g++){
                 v.innerHTML+=(`${t.value} x ${g} = ${t.value * g} <br>`) 
                 y.innerHTML=(`${t.value}x Table `)
-                c.disabled = false
-
-                
+                c.disabled = false                
             }
             t.value = "";
             c.disabled = true;
             c.style.background="green"
             c.style.cursor= "not-allowed"
-
-            
         }
 
         function reset(){
@@ -32,7 +26,6 @@
             c.disabled = false
             c.style.background= "blue"  
             c.style.cursor="default"
-
         }
 
         back.addEventListener("click", () => {
@@ -91,8 +84,7 @@
             ft.innerHTML=(`Factors of ${gt}`)
             sea.innerHTML= (`${gt} = {${fact}}`)
             get.value=""
-            return fact
-            
+            return fact  
         })
 
         cl.addEventListener("click", () =>{
