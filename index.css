@@ -11,3 +11,33 @@
     75% {box-shadow: 10px 10px 10px rgb(8, 228, 8);}
     100% {box-shadow: 10px 10px 10px 10px rgb(247, 161, 3);}
 }
+
+.blue {
+    background-color: blue;
+}
+
+.blue:hover{
+    background-color: rgb(57, 57, 189);
+}
+
+#cancil {
+    display: none;
+    padding-left: 40%;
+}
+
+.multi{
+    display: none;
+}
+
+.start {
+    display: block;
+}
+
+#select {
+    display: none;
+}
+
+#factor{
+    display: none;
+}
+
