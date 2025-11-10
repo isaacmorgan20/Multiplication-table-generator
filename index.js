@@ -72,6 +72,9 @@
         let ft = document.getElementById("ft")
         let factor = document.getElementById("factor")
         let cl = document.getElementById("cl")
+        let quite = document.getElementById("quite")
+        let multip = document.getElementById("multip")
+        let add = document.getElementById("add")
 
         bt.addEventListener("click", () => {
             let gt = get.value
@@ -91,6 +94,18 @@
             get.value= ""
             ft.innerHTML=""
             sea.innerHTML=""
+        })
+
+        quite.addEventListener("click", () =>{
+            alert("Not functioning yet")
+        })
+
+        multip.addEventListener("click", () =>{
+            alert("Nothing in here")
+        })
+
+        add.addEventListener("click", () =>{
+            alert("Coming soon")
         })
        
 
